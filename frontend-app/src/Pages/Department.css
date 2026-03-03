@@ -1,0 +1,268 @@
+
+/* Page wrapper */
+.department-page {
+  margin-left: 260px;   /* Ingana na sidebar */
+  padding: 40px;
+  min-height: 100vh;
+  background-color: #f3f4f6;
+}
+
+/* Title style */
+.department-page h1 {
+  font-size: 28px;
+  color: #172e6d;
+  margin-bottom: 20px;
+}
+
+/* Card style example */
+.department-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Container ifata za cards */
+.home-container {
+  margin-left: 17px; /* kugirango itinjira muri sidebar */
+  padding: 40px;
+  background-color: #f1f5f9;
+  min-height: 100vh;
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+/* Card Style */
+.home-image {
+  flex: 1;
+  min-width: 250px;
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  border-top: 5px solid #16357a;
+}
+
+/* Hover Effect */
+.home-image:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Title */
+.home-image h2 {
+  color: #1e3a8a;
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+/* Paragraph */
+.home-image p {
+  color: #475569;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.employee-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  width: 100%;
+}
+
+.employee-form {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.employee-form input,
+.employee-form select {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 15px;
+}
+
+.employee-form input:focus,
+.employee-form select:focus {
+  border-color: #0a1630;
+  box-shadow: 0 0 5px rgba(8, 27, 66, 0.4);
+  outline: none;
+}
+
+.employee-form button {
+  width: 100%;
+  padding: 14px;
+  background-color: #2563eb;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  border: none;
+}
+
+.employee-table-container {
+  overflow-x: auto;
+}
+
+.employee-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  border-radius: 12px;
+}
+
+.employee-table th {
+  background-color: #0c1631;
+  color: white;
+  padding: 12px 15px;
+}
+
+.employee-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.employee-table tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+.edit-btn {
+  padding: 6px 12px;
+  background-color: #0b1630;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+.edit-btn:hover { background-color: #0b1536; }
+
+.delete-btn {
+  padding: 6px 12px;
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-btn:hover { background-color: #b91c1c; }
+
+
+
+.department-page {
+  margin-left: 260px; 
+  padding: 40px;
+  min-height: 100vh;
+  background-color: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.department-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  width: 100%;
+}
+
+.department-form {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.department-form input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 15px;
+}
+
+.department-form input:focus {
+  outline: none;
+  border-color: #091631;
+  box-shadow: 0 0 5px rgba(37,99,235,0.4);
+}
+
+.department-form button {
+  width: 100%;
+  padding: 14px;
+  background-color: #0b1938;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  border: none;
+}
+
+.department-table-container {
+  overflow-x: auto;
+}
+
+.department-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  border-radius: 12px;
+}
+
+.department-table th {
+  background-color: #091536;
+  color: white;
+  padding: 12px 15px;
+}
+
+.department-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.department-table tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+.edit-btn {
+  padding: 6px 12px;
+  background-color: #07122b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+.edit-btn:hover { background-color: #08102b; }
+
+.delete-btn {
+  padding: 6px 12px;
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-btn:hover { background-color: #b91c1c; }
+button[type="submit"] {
+  width: 100%;
+  padding: 14px;
+  cursor: pointer;
+  background-color: #091630;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  border: none;
+}
